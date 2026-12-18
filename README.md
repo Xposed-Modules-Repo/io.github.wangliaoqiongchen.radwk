@@ -9,14 +9,17 @@
 
 <table>
 <tr>
+<td align="center"><b>开屏对比</b></td>
 <td align="center">未使用模块</td>
 <td align="center">使用模块</td>
 </tr>
 <tr>
+<td align="center"><b>开屏对比</b></td>
 <td><img src="screenshot3.png" width="270"/></td>
 <td><img src="screenshot4.png" width="270"/></td>
 </tr>
 <tr>
+<td align="center"><b>界面对比</b></td>
 <td><img src="screenshot5.png" width="270"/></td>
 <td><img src="screenshot6.png" width="270"/></td>
 </tr>
