@@ -5,14 +5,30 @@
 > [!WARNING]
 > 本模块通过逆向定位 6.9.0 版本的混淆类名实现，其他版本不保证可用。
 
-| | |
-|---|---|
-| 开屏 | ![开屏1](screenshot3.png) |[开屏2](screenshot4.png) |
-| 界面 | ![界面1](screenshot5.png) |[界面2](screenshot6.png) |
+## 对比图
 
-VIP 未解锁，仅去广告：
+<table>
+<tr>
+<td><img src="screenshot3.png" width="270"/></td>
+<td><img src="screenshot4.png" width="270"/></td>
+</tr>
+<tr>
+<td align="center">开屏对比 1</td>
+<td align="center">开屏对比 2</td>
+</tr>
+<tr>
+<td><img src="screenshot5.png" width="270"/></td>
+<td><img src="screenshot6.png" width="270"/></td>
+</tr>
+<tr>
+<td align="center">界面对比 1</td>
+<td align="center">界面对比 2</td>
+</tr>
+</table>
 
-![VIP](screenshot7.png)
+## VIP 未解锁，仅去广告
+
+<p align="center"><img src="screenshot7.png" width="270"/></p>
 
 ## 基本信息
 
