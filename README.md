@@ -7,8 +7,8 @@
 
 | | |
 |---|---|
-| 开屏 | ![开屏1](screenshot3.png) ![开屏2](screenshot4.png) |
-| 界面 | ![界面1](screenshot5.png) ![界面2](screenshot6.png) |
+| 开屏 | ![开屏1](screenshot3.png) |[开屏2](screenshot4.png) |
+| 界面 | ![界面1](screenshot5.png) |[界面2](screenshot6.png) |
 
 VIP 未解锁，仅去广告：
 
