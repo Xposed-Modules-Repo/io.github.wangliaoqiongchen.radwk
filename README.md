@@ -29,14 +29,6 @@
 
 <p align="center"><img src="screenshot7.png" width="270"/></p>
 
-## 基本信息
-
-- 包名：`io.github.wangliaoqiongchen.radwk`
-- 版本：`6.9.0` / versionCode `690`
-- 目标应用：WakeUp课程表 `com.suda.yzune.wakeupschedule`（仅 6.9.0）
-- 许可证：[GPL-3.0](https://github.com/wangliaoqiongchen/Radwk/blob/master/LICENSE) — 任何基于本项目的修改版分发时必须同样以 GPL-3.0 开源。
-- 源码与构建：https://github.com/wangliaoqiongchen/Radwk
-
 ## 安装
 
 1. 已 root 并装有 LSPosed 的设备
