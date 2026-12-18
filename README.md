@@ -9,7 +9,7 @@
 
 <table>
 <tr>
-<td align="center"><b>开屏对比</b></td>
+<td align="center"><b></b></td>
 <td align="center">未使用模块</td>
 <td align="center">使用模块</td>
 </tr>
